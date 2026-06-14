@@ -1,0 +1,36 @@
+source,field,original_name,normalized_name
+evidence,claimant_name,Abigail,ABIGAIL
+evidence,claimant_name,Bridget,BRIDGET
+evidence,claimant_name,Courtney,COURTNEY
+evidence,claimant_name,Denise,DENISE
+summary,client_name,Abigail,ABIGAIL
+evidence,client_name,Abigail,ABIGAIL
+evidence,client_name,Bridget,BRIDGET
+summary,client_name,Bridget LP,BRIDGET LP
+evidence,client_name,Courtney,COURTNEY
+summary,client_name,Courtney Capital,COURTNEY CAPITAL
+summary,client_name,Denise,DENISE
+evidence,client_name,Denise,DENISE
+summary,fee_entity,Abigail Investors L.P (acting on behalf of client managed funds),ABIGAIL INVESTORS LP ACTING ON BEHALF OF CLIENT MANAGED FUNDS
+summary,fee_entity,Bridget LP,BRIDGET LP
+summary,fee_entity,Courtney Capital LLP,COURTNEY CAPITAL LLP
+summary,fee_entity,Denise Capital Partners LP,DENISE CAPITALPARTNERS LP
+summary,subfund_name,Brid Partners LLC,BRID PARTNERS LLC
+summary,subfund_name,Centre Street Gail Partnership LP,CENTRE STREET GAILPARTNERSHIP LP
+summary,subfund_name,Courtney MASTER FUND,COURTNEY MASTER FUND
+summary,subfund_name,CPA V Cayman Securities Ltd,CPA V CAYMAN SECURITIES LTD
+summary,subfund_name,CPA V Pooling Fund II LP,CPA V POOLING FUND II LP
+summary,subfund_name,CVI CSF Master Fund II LP,CVI CSF MASTER FUND II LP
+summary,subfund_name,"CVI General Partner, LLC (ausschliesslich handelnd als General Partner von CVI CSF Cayman Securities LP; acting solely in its capacity as a general partner of CVI CSF Cayman Securities LP)",CVI GENERALPARTNER LLC AUSSCHLIESSLICH HANDELND ALS GENERALPARTNER VON CVI CSF CAYMAN SECURITIES LP ACTING SOLELY IN ITS CAPACITY AS A GENERALPARTNER OF CVI CSF CAYMAN SECURITIES LP
+summary,subfund_name,"CVI General Partner, LLC (ausschliesslich handelnd als General Partner von FPI AA Cayman Securities LP; acting solely in its capacity as a general partner of FPI AA Cayman Securities LP)",CVI GENERALPARTNER LLC AUSSCHLIESSLICH HANDELND ALS GENERALPARTNER VON FPI AA CAYMAN SECURITIES LP ACTING SOLELY IN ITS CAPACITY AS A GENERALPARTNER OF FPI AA CAYMAN SECURITIES LP
+summary,subfund_name,Death V Partners LLC,DEATH V PARTNERS LLC
+summary,subfund_name,"Denise Capital Partners LP, handelnd für ihren Investment Fund Denise Master Fund LP (on behalf of its investment fund Denise Master Fund LP)",DENISE CAPITALPARTNERS LP HANDELND FÜR IHREN INVESTMENT FUND DENISE MASTER FUND LP ON BEHALF OF ITS INVESTMENT FUND DENISE MASTER FUND LP
+summary,subfund_name,"Denise Capital Partners LP, handelnd für ihren Investment Fund Denise Trust Master Fund II LP (on behalf of its investment fund Denise Trust Master Fund II LP)",DENISE CAPITALPARTNERS LP HANDELND FÜR IHREN INVESTMENT FUND DENISE TRUST MASTER FUND II LP ON BEHALF OF ITS INVESTMENT FUND DENISE TRUST MASTER FUND II LP
+summary,subfund_name,"Denise Capital Partners LP, handelnd für ihren Investment Fund Denise Trust Master Fund LP (on behalf of its investment fund Denise Trust Master Fund LP)",DENISE CAPITALPARTNERS LP HANDELND FÜR IHREN INVESTMENT FUND DENISE TRUST MASTER FUND LP ON BEHALF OF ITS INVESTMENT FUND DENISE TRUST MASTER FUND LP
+summary,subfund_name,FPI AA Cayman Securities Ltd,FPI AA CAYMAN SECURITIES LTD
+summary,subfund_name,FPI AA Master Fund II LP,FPI AA MASTER FUND II LP
+summary,subfund_name,Gail CCF Cayman Securities Ltd,GAIL CCF CAYMAN SECURITIES LTD
+summary,subfund_name,Gail Contingent Credit Fund LP,GAIL CONTINGENT CREDIT FUND LP
+summary,subfund_name,Gail CSC Cayman Securities Ltd,GAIL CSC CAYMAN SECURITIES LTD
+summary,subfund_name,Gail GCF Cayman Securities Ltd,GAIL GCF CAYMAN SECURITIES LTD
+summary,subfund_name,Jet Master Ltd,JET MASTER LTD

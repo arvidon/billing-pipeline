@@ -1,0 +1,22 @@
+[project]
+name = "claim-billing"
+version = "0.1.0"
+description = "Evidence-to-ledger pipeline for group claim billing."
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi",
+  "openpyxl",
+  "pandas",
+  "pydantic>=2",
+  "pypdf",
+  "sqlalchemy",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

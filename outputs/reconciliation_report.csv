@@ -1,0 +1,51 @@
+reconciliation_id,claimant_name,isin,summary_amount,evidence_amount,difference,match_status,confidence
+bd136d4c-ca3d-5447-8536-06e09f8b5e07,Gail CCF Cayman Securities Ltd,US225436AA21,2290000,,,no_match,0
+3f4e9529-39f4-5594-9e92-c85e028b71f3,Gail Contingent Credit Fund LP,US225401AJ72,1159000,,,no_match,0
+99fc3c5c-0665-5ca3-81c1-7788c9e02c01,Gail CSC Cayman Securities Ltd,US225436AA21,3436000,,,no_match,0
+675fecb1-eeef-5481-9a8c-9e5a9892a674,Gail GCF Cayman Securities Ltd,US225436AA21,1985000,,,no_match,0
+1bf2e956-81d3-59e4-b76f-af863064c558,Gail GCF Cayman Securities Ltd,US225401AJ72,1005000,,,no_match,0
+acf0fbe8-ff34-55d4-8522-9858db6e28fc,Centre Street Gail Partnership LP,US225401AJ72,1740000,,,no_match,0
+dff3ab7d-4e0b-5041-b110-0216131a069d,FPI AA Master Fund II LP,US225401AJ72,2278000,,,no_match,0
+33fe35f2-f423-595f-9049-5f248cde3d34,FPI AA Cayman Securities Ltd,US225436AA21,876000,,,no_match,0
+fedab007-213b-5ee4-a9be-0a3fef0167db,FPI AA Cayman Securities Ltd,US225401AJ72,444000,,,no_match,0
+a3a4f87f-8f1e-5171-a57f-956d11e7f4db,CVI CSF Master Fund II LP,US225401AJ72,428000,,,no_match,0
+eb01e4b4-cfeb-52f6-a368-9174d18b4420,CPA V Cayman Securities Ltd,US225436AA21,25569000,,,no_match,0
+2d9360e1-2fd5-509d-9adc-ad1ef090b0f5,CPA V Pooling Fund II LP,US225401AJ72,12946000,,,no_match,0
+4bea1600-2c6a-5362-a42e-2ca770f5e275,"CVI General Partner, LLC (ausschliesslich handelnd als General Partner von FPI AA Cayman Securities LP; acting solely in its capacity as a general partner of FPI AA Cayman Securities LP)",US225436AA21,4498000,,,no_match,0
+22bf9932-349e-5376-b796-4a6c56e7c5fc,"CVI General Partner, LLC (ausschliesslich handelnd als General Partner von CVI CSF Cayman Securities LP; acting solely in its capacity as a general partner of CVI CSF Cayman Securities LP)",US225436AA21,846000,,,no_match,0
+f49e819e-b074-5920-accd-1f8bda588577,Brid Partners LLC,US22546DAB29,24948000,,,no_match,0
+0a9b7e87-c404-59e5-8c2e-9824fee12d90,Brid Partners LLC,US225436AA21,51645000,,,no_match,0
+e55f8b78-5010-5f14-9b9c-22863c7813ab,Brid Partners LLC,US225401AJ72,41550000,,,no_match,0
+f2047ed6-ec08-5f52-ba3e-2326221d93a8,Brid Partners LLC,US225401AK46,11220000,,,no_match,0
+5b2c94b4-dfac-5d41-8316-5ca701d2f662,Brid Partners LLC,US225401AL29,72600000,,,no_match,0
+f4cc33e1-252a-5c15-9379-bb70d567b93f,Brid Partners LLC,US225401AR98,14602000,,,no_match,0
+7ca2959d-92ec-56f9-9720-c62cc852570a,Brid Partners LLC,US225401AS71,1694000,,,no_match,0
+efc1ac84-ae4c-5bcc-afc5-f20613b566d4,Brid Partners LLC,US225401AX66,9900000,,,no_match,0
+702e121a-0d02-5ab6-9959-3ea0cbd30aeb,Jet Master Ltd,US22546DAB29,12852000,,,no_match,0
+ab5e4957-7b1f-5e3c-aefa-85692121bf86,Jet Master Ltd,US225436AA21,26605000,,,no_match,0
+20538cc3-de78-542f-af8f-5f4b3a80e988,Jet Master Ltd,US225401AJ72,21405000,,,no_match,0
+c43d8ad4-60b6-5441-9e64-ee57453e1e40,Jet Master Ltd,US225401AK46,5780000,,,no_match,0
+2e8fabb5-1fea-512a-bd27-58d7bc34a7dc,Jet Master Ltd,US225401AL29,37400000,,,no_match,0
+b19e259c-77d3-5aa5-9e75-be15e5e728b5,Jet Master Ltd,US225401AR98,7523000,,,no_match,0
+57ab8b27-74ef-57a4-b7b3-e5a4466da415,Jet Master Ltd,US225401AS71,872000,,,no_match,0
+40fef902-60aa-534c-b6c9-b6d61f003d1f,Jet Master Ltd,US225401AX66,5100000,,,no_match,0
+fddaaedf-5c95-5c90-ac18-41f87efd52be,Courtney MASTER FUND,US22546DAB29,23565000,,,no_match,0
+16af5387-482c-5684-b9d8-65046cef2f72,Courtney MASTER FUND,US225436AA21,70943000,,,no_match,0
+edc0ce60-0ad3-5ac3-8612-3bd0b63991d9,Death V Partners LLC,US22546DAB29,2725000,,,no_match,0
+8273d3bc-02ea-5397-ac79-641e7debf0f2,Death V Partners LLC,US225436AA21,9289000,,,no_match,0
+6be9761a-7ada-5320-afda-51877b37c068,"Denise Capital Partners LP, handelnd für ihren Investment Fund Denise Master Fund LP (on behalf of its investment fund Denise Master Fund LP)",US225401AJ72,15647000,,,no_match,0
+cca68d46-56bb-529c-b436-1034130b91de,"Denise Capital Partners LP, handelnd für ihren Investment Fund Denise Master Fund LP (on behalf of its investment fund Denise Master Fund LP)",US225401AK46,16350000,,,no_match,0
+4e04ca6e-2b35-5813-af4c-2acbb68513a0,"Denise Capital Partners LP, handelnd für ihren Investment Fund Denise Master Fund LP (on behalf of its investment fund Denise Master Fund LP)",US225401AN84,1710000,,,no_match,0
+3cac0578-9ea4-5324-a45e-25cb6778ac6e,"Denise Capital Partners LP, handelnd für ihren Investment Fund Denise Master Fund LP (on behalf of its investment fund Denise Master Fund LP)",US225401AR98,16100000,,,no_match,0
+67e107d3-7a58-5fc1-8f10-b09e7a6741e4,"Denise Capital Partners LP, handelnd für ihren Investment Fund Denise Master Fund LP (on behalf of its investment fund Denise Master Fund LP)",US225401AS71,5000000,,,no_match,0
+87ff7bfe-f524-5e87-8b13-021081cfdeb4,"Denise Capital Partners LP, handelnd für ihren Investment Fund Denise Master Fund LP (on behalf of its investment fund Denise Master Fund LP)",US225401AX66,24060000,,,no_match,0
+4bc4a17a-b65a-523d-bed1-78198a5e99ac,"Denise Capital Partners LP, handelnd für ihren Investment Fund Denise Trust Master Fund LP (on behalf of its investment fund Denise Trust Master Fund LP)",US225401AJ72,2100000,,,no_match,0
+0e5a32e4-833a-5ccc-9a42-38cd610035a5,"Denise Capital Partners LP, handelnd für ihren Investment Fund Denise Trust Master Fund LP (on behalf of its investment fund Denise Trust Master Fund LP)",US225401AK46,2200000,,,no_match,0
+aa869a96-d05c-55c1-85cf-0440e6b9c139,"Denise Capital Partners LP, handelnd für ihren Investment Fund Denise Trust Master Fund LP (on behalf of its investment fund Denise Trust Master Fund LP)",US225401AN84,250000,,,no_match,0
+b261f95b-4459-5bbf-9efd-47db94786f96,"Denise Capital Partners LP, handelnd für ihren Investment Fund Denise Trust Master Fund LP (on behalf of its investment fund Denise Trust Master Fund LP)",US225401AR98,2150000,,,no_match,0
+e401842d-4670-58f1-922c-6039a668187f,"Denise Capital Partners LP, handelnd für ihren Investment Fund Denise Trust Master Fund LP (on behalf of its investment fund Denise Trust Master Fund LP)",US225401AX66,3250000,,,no_match,0
+0519ad14-0531-5f4d-bc64-ddad9c14f656,"Denise Capital Partners LP, handelnd für ihren Investment Fund Denise Trust Master Fund II LP (on behalf of its investment fund Denise Trust Master Fund II LP)",US225401AJ72,3250000,,,no_match,0
+609f8c3b-1084-5efb-9df9-ded56e1ca76b,"Denise Capital Partners LP, handelnd für ihren Investment Fund Denise Trust Master Fund II LP (on behalf of its investment fund Denise Trust Master Fund II LP)",US225401AK46,3400000,,,no_match,0
+52663ac7-5b07-5bd3-9a14-e64ae6d2c744,"Denise Capital Partners LP, handelnd für ihren Investment Fund Denise Trust Master Fund II LP (on behalf of its investment fund Denise Trust Master Fund II LP)",US225401AN84,350000,,,no_match,0
+2850c2a6-0893-5750-83b5-8b281c8ac8d4,"Denise Capital Partners LP, handelnd für ihren Investment Fund Denise Trust Master Fund II LP (on behalf of its investment fund Denise Trust Master Fund II LP)",US225401AR98,3300000,,,no_match,0
+6da8928b-1798-5fab-8c58-ee9fca891239,"Denise Capital Partners LP, handelnd für ihren Investment Fund Denise Trust Master Fund II LP (on behalf of its investment fund Denise Trust Master Fund II LP)",US225401AX66,4950000,,,no_match,0
